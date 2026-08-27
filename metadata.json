@@ -1,0 +1,6 @@
+{
+  "name": "TK Qur'an Para Sahabat Kampung Baru",
+  "description": "Website Resmi dan CMS TK Qur'an Para Sahabat Kampung Baru, Muara Tembesi, Batang Hari, Jambi. Sekolah Tahfizh Qur'an, Adab, Ibadah, dan Pendidikan Usia Dini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

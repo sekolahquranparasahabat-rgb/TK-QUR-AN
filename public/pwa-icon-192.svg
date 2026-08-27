@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" fill="none">
+  <!-- Deep Evergreen Background with rounded squircle -->
+  <rect width="192" height="192" rx="42" fill="#16423C"/>
+  <rect x="8" y="8" width="176" height="176" rx="36" stroke="#C7A351" stroke-width="4" stroke-opacity="0.85"/>
+  
+  <!-- Islamic Star/Geometric Subtle Glow -->
+  <rect x="24" y="24" width="144" height="144" rx="28" fill="#0D2E29" opacity="0.6"/>
+  <rect x="24" y="24" width="144" height="144" rx="28" transform="rotate(45 96 96)" fill="#C7A351" opacity="0.15"/>
+  
+  <!-- Open Quran Book Motif -->
+  <g transform="translate(16, 12)">
+    <path d="M 44 120 C 64 104 84 108 96 114 C 108 108 128 104 148 120 L 148 64 C 128 48 108 52 96 58 C 84 52 64 48 44 64 Z" fill="#ffffff" stroke="#C7A351" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 96 58 L 96 114" stroke="#16423C" stroke-width="4"/>
+    
+    <!-- Quran Page Lines -->
+    <path d="M 58 78 Q 72 70 82 74" stroke="#C7A351" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 58 90 Q 72 82 82 86" stroke="#C7A351" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 58 102 Q 72 94 82 98" stroke="#C7A351" stroke-width="3" stroke-linecap="round"/>
+    
+    <path d="M 110 74 Q 120 70 134 78" stroke="#C7A351" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 110 86 Q 120 82 134 90" stroke="#C7A351" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 110 98 Q 120 94 134 102" stroke="#C7A351" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- 8-point Radiant Gold Star of Guidance -->
+    <polygon points="96,28 101,38 112,38 103,45 106,56 96,49 86,56 89,45 80,38 91,38" fill="#C7A351"/>
+  </g>
+  
+  <!-- Subtle Badge Text Ribbon -->
+  <rect x="36" y="148" width="120" height="24" rx="12" fill="#C7A351"/>
+  <text x="96" y="164" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="800" fill="#16423C" text-anchor="middle" letter-spacing="1">
+    TK QUR'AN
+  </text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" fill="none">
+  <!-- Badge Background -->
+  <rect width="400" height="100" rx="16" fill="transparent"/>
+  
+  <!-- Emblem Shield / Quran Icon -->
+  <g transform="translate(15, 10)">
+    <!-- Outer Octagram / Star of Al-Quds subtle contour -->
+    <rect x="5" y="5" width="70" height="70" rx="20" fill="#065f46" />
+    <rect x="5" y="5" width="70" height="70" rx="20" transform="rotate(45 40 40)" fill="#047857" opacity="0.4" />
+    <rect x="8" y="8" width="64" height="64" rx="18" stroke="#f59e0b" stroke-width="2" />
+    
+    <!-- Open Holy Quran Vector Motif -->
+    <path d="M 22 56 C 30 50 38 52 40 54 C 42 52 50 50 58 56 L 58 32 C 50 26 42 28 40 30 C 38 28 30 26 22 32 Z" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Book Spine & Pages -->
+    <path d="M 40 30 L 40 54" stroke="#065f46" stroke-width="1.5"/>
+    <path d="M 27 38 Q 33 34 37 36" stroke="#059669" stroke-width="1" stroke-linecap="round"/>
+    <path d="M 27 43 Q 33 39 37 41" stroke="#059669" stroke-width="1" stroke-linecap="round"/>
+    <path d="M 27 48 Q 33 44 37 46" stroke="#059669" stroke-width="1" stroke-linecap="round"/>
+    <path d="M 43 36 Q 47 34 53 38" stroke="#059669" stroke-width="1" stroke-linecap="round"/>
+    <path d="M 43 41 Q 47 39 53 43" stroke="#059669" stroke-width="1" stroke-linecap="round"/>
+    <path d="M 43 46 Q 47 44 53 48" stroke="#059669" stroke-width="1" stroke-linecap="round"/>
+    
+    <!-- Radiant Star Accent above Quran -->
+    <polygon points="40,16 42,21 47,21 43,24 45,29 40,26 35,29 37,24 33,21 38,21" fill="#f59e0b"/>
+  </g>
+
+  <!-- Typography -->
+  <g transform="translate(105, 26)">
+    <!-- Small Category Label -->
+    <text x="0" y="0" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" fill="#059669" letter-spacing="1.5">
+      PENDIDIKAN ISLAM USIA DINI
+    </text>
+    <!-- Main Title -->
+    <text x="0" y="24" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="20" font-weight="800" fill="#065f46" letter-spacing="0.5">
+      TK QUR'AN PARA SAHABAT
+    </text>
+    <!-- Subtitle / Location -->
+    <text x="0" y="44" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600" fill="#d97706" letter-spacing="0.8">
+      KAMPUNG BARU – MUARA TEMBESI – JAMBI
+    </text>
+  </g>
+</svg>

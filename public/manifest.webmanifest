@@ -1,0 +1,68 @@
+{
+  "name": "TK Qur'an Para Sahabat Kampung Baru",
+  "short_name": "TK Para Sahabat",
+  "description": "Website Resmi dan Sistem Informasi TK Qur'an Para Sahabat Kampung Baru, Kec. Muara Tembesi, Batang Hari, Jambi. Sekolah Tahfizh Qur'an & Pendidikan Karakter Usia Dini.",
+  "start_url": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F9F7F2",
+  "theme_color": "#16423C",
+  "lang": "id",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "kids",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pendaftaran PPDB",
+      "short_name": "PPDB Online",
+      "description": "Daftar santri baru TK Qur'an Para Sahabat",
+      "url": "/#ppdb",
+      "icons": [{ "src": "/favicon.svg", "sizes": "64x64" }]
+    },
+    {
+      "name": "Mutaba'ah Santri",
+      "short_name": "Cek Hafalan",
+      "description": "Portal pemantauan capaian hafalan anak",
+      "url": "/#progres",
+      "icons": [{ "src": "/favicon.svg", "sizes": "64x64" }]
+    },
+    {
+      "name": "Program & Tahfizh",
+      "short_name": "Tahfizh",
+      "description": "Kurikulum dan metode talaqqi tahfizh",
+      "url": "/#tahfizh",
+      "icons": [{ "src": "/favicon.svg", "sizes": "64x64" }]
+    },
+    {
+      "name": "Hubungi Sekolah",
+      "short_name": "WhatsApp",
+      "description": "Konsultasi langsung via WhatsApp resmi",
+      "url": "/#kontak",
+      "icons": [{ "src": "/favicon.svg", "sizes": "64x64" }]
+    }
+  ]
+}
