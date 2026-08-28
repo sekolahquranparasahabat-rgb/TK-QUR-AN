@@ -33,7 +33,7 @@ export const Footer: React.FC = () => {
               {settings?.tagline || "Tumbuh Bersama Al-Qur'an, Beradab Sejak Dini"} — Lembaga pendidikan anak usia dini berbasis Tahfizh Qur'an Juz 30 dan Adab Nabawiyah di Desa Kampung Baru, Kec. Muara Tembesi, Batang Hari, Jambi.
             </p>
 
-            <div className="pt-2 text-xs text-[#C7A351] font-semibold space-y-1 font-sans">
+            <div className="pt-2 text-xs text-amber-300 font-semibold space-y-1 font-sans">
               <p>• NPSN: 69987214 (Terdaftar Resmi)</p>
               <p>• Admin : Ustadz Ilyas Hasim Yusuf, S.Pd., C,EQT.</p>
               <p>• Kepala Sekolah: Ustadzah Eka Lusiana, S.Pd., C,EQT.</p>

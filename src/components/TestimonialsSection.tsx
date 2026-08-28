@@ -42,18 +42,22 @@ export const TestimonialsSection: React.FC = () => {
   };
 
   return (
-    <section id="testimoni" className="py-16 sm:py-24 bg-[#F9F7F2] border-b border-[#E8E2D6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section id="testimoni" className="py-16 sm:py-24 bg-gradient-to-b from-[#FFFDF7] via-[#FFFBEB] to-[#F0F9FF] border-b border-[#BAE6FD] relative overflow-hidden">
+      {/* Cheerful background glows */}
+      <div className="absolute top-1/4 left-0 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-10 right-0 w-80 h-80 bg-sky-200/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-[11px] font-bold uppercase tracking-widest text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-4 py-1.5 rounded-full inline-block">
-            PENGALAMAN ORANG TUA
+          <span className="text-[11px] font-bold uppercase tracking-widest text-amber-800 bg-amber-100 border border-amber-300 px-4 py-1.5 rounded-full inline-block shadow-2xs">
+            💬 PENGALAMAN ORANG TUA CERIA
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#16423C] mt-3 mb-4">
             Kata Ayah & Bunda Santri
           </h2>
-          <p className="text-sm sm:text-base text-[#6A7171] leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed font-sans">
             Kisah nyata perkembangan hafalan, kemandirian shalat, dan perubahan adab ananda setelah bergabung di TK Qur'an Para Sahabat.
           </p>
         </div>
@@ -63,7 +67,7 @@ export const TestimonialsSection: React.FC = () => {
           {testimonials.map((item) => (
             <div
               key={item.id}
-              className="bg-white rounded-2xl p-6 sm:p-7 border border-[#E8E2D6] hover:border-[#BBD0CA] shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+              className="bg-white rounded-3xl p-6 sm:p-7 border-2 border-amber-100 hover:border-amber-400 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between transform hover:-translate-y-1"
             >
               <div>
                 {/* Rating Stars & Quote Icon */}
@@ -73,16 +77,16 @@ export const TestimonialsSection: React.FC = () => {
                       <Star
                         key={s}
                         className={`w-4 h-4 ${
-                          s <= item.rating ? 'text-[#C7A351] fill-[#C7A351]' : 'text-slate-200'
+                          s <= item.rating ? 'text-amber-400 fill-amber-400' : 'text-slate-200'
                         }`}
                       />
                     ))}
                   </div>
-                  <Quote className="w-6 h-6 text-[#C7A351]/40" />
+                  <Quote className="w-6 h-6 text-amber-400/60" />
                 </div>
 
                 {/* Content */}
-                <p className="text-xs sm:text-sm text-[#2C3333] leading-relaxed italic mb-6 font-sans">
+                <p className="text-xs sm:text-sm text-[#334155] leading-relaxed italic mb-6 font-sans">
                   "{item.content}"
                 </p>
               </div>

@@ -31,8 +31,8 @@ function MainAppContent() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-[#F9F7F2] flex flex-col items-center justify-center p-6 text-center">
-        <div className="w-16 h-16 rounded-2xl bg-[#16423C] flex items-center justify-center shadow-xl border-2 border-[#C7A351] p-2 mb-4 animate-bounce">
+      <div className="min-h-screen bg-gradient-to-b from-[#FFFBEB] via-[#FEF9C3]/50 to-[#F0FDF4] flex flex-col items-center justify-center p-6 text-center">
+        <div className="w-16 h-16 rounded-2xl bg-[#16423C] flex items-center justify-center shadow-xl border-2 border-amber-400 p-2 mb-4 animate-bounce">
           <svg viewBox="0 0 64 64" fill="none" className="w-full h-full">
             <rect width="64" height="64" rx="14" fill="#16423C"/>
             <path d="M 14 44 C 22 38 28 40 32 42 C 36 40 42 38 50 44 L 50 24 C 42 18 36 20 32 22 C 28 20 22 18 14 24 Z" fill="#ffffff" stroke="#C7A351" strokeWidth="2"/>
@@ -40,13 +40,13 @@ function MainAppContent() {
           </svg>
         </div>
         <h2 className="text-lg font-serif font-bold text-[#16423C] tracking-wide">TK QUR'AN PARA SAHABAT</h2>
-        <p className="text-xs text-[#C7A351] font-semibold mt-1">Memuat Data Sekolah & Kurikulum...</p>
+        <p className="text-xs text-amber-700 font-bold mt-1">Memuat Data Sekolah & Kurikulum Ceria...</p>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F9F7F2] text-[#2C3333]">
+    <div className="min-h-screen flex flex-col bg-[#FFFDF8] text-[#1E293B]">
       {/* Top Notification / Announcement Bar */}
       <AnnouncementBar />
 

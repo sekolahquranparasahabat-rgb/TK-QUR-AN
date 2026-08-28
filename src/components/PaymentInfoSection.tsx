@@ -51,18 +51,22 @@ export const PaymentInfoSection: React.FC = () => {
   };
 
   return (
-    <section id="pembayaran" className="py-16 sm:py-24 bg-white border-b border-[#E8E2D6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section id="pembayaran" className="py-16 sm:py-24 bg-gradient-to-b from-[#F0FDF4] via-white to-[#FFFBEB] border-b border-[#BAE6FD] relative overflow-hidden">
+      {/* Cheerful background ambient glows */}
+      <div className="absolute top-1/4 left-0 w-80 h-80 bg-emerald-200/30 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-10 right-0 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-[11px] font-bold uppercase tracking-widest text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-4 py-1.5 rounded-full inline-block">
-            BIAYA & TRANSAKSI RESMI
+          <span className="text-[11px] font-bold uppercase tracking-widest text-emerald-800 bg-emerald-100 border border-emerald-300 px-4 py-1.5 rounded-full inline-block shadow-2xs">
+            💳 BIAYA & TRANSAKSI RESMI
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#16423C] mt-3 mb-4">
             Informasi Pembayaran & Rekening Sekolah
           </h2>
-          <p className="text-sm sm:text-base text-[#6A7171] leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed font-sans">
             Semua pembayaran pendaftaran PPDB, infak gedung, dan SPP bulanan disalurkan secara aman dan transparan melalui rekening resmi institusi dan QRIS.
           </p>
         </div>
@@ -72,21 +76,21 @@ export const PaymentInfoSection: React.FC = () => {
           {bankAccounts.map((bank) => (
             <div
               key={bank.id}
-              className={`rounded-2xl p-6 border transition-all duration-300 flex flex-col justify-between ${
+              className={`rounded-3xl p-6 sm:p-7 border-2 transition-all duration-300 flex flex-col justify-between shadow-xs hover:shadow-xl transform hover:-translate-y-1 ${
                 bank.isQris
-                  ? 'bg-[#FDF3E6]/60 border-[#E8DCC2] shadow-xs'
-                  : 'bg-[#F9F7F2] hover:bg-white border-[#E8E2D6] hover:border-[#BBD0CA] shadow-xs hover:shadow-md'
+                  ? 'bg-gradient-to-br from-amber-50 to-orange-50 border-amber-300'
+                  : 'bg-white hover:bg-emerald-50/40 border-emerald-100 hover:border-emerald-300'
               }`}
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-white border border-[#E8E2D6] text-[#16423C] shadow-2xs font-sans">
+                  <span className="text-xs font-bold px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-[#16423C] shadow-2xs font-sans">
                     {bank.bankName}
                   </span>
                   {bank.isQris ? (
-                    <QrCode className="w-5 h-5 text-[#C7A351]" />
+                    <QrCode className="w-6 h-6 text-amber-600" />
                   ) : (
-                    <CreditCard className="w-5 h-5 text-[#16423C]" />
+                    <CreditCard className="w-6 h-6 text-emerald-600" />
                   )}
                 </div>
 

@@ -15,18 +15,22 @@ export const NewsSection: React.FC = () => {
     : articles.filter(a => a.category === selectedTag || a.tags.includes(selectedTag));
 
   return (
-    <section id="berita" className="py-16 sm:py-24 bg-white border-b border-[#E8E2D6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section id="berita" className="py-16 sm:py-24 bg-gradient-to-b from-[#F0FDF4] via-white to-[#FFFDF7] border-b border-[#BAE6FD] relative overflow-hidden">
+      {/* Playful background glows */}
+      <div className="absolute top-1/4 right-0 w-80 h-80 bg-emerald-200/30 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-10 left-0 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-[11px] font-bold uppercase tracking-widest text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-4 py-1.5 rounded-full inline-block">
-            KABAR & EDUKASI KELUARGA
+          <span className="text-[11px] font-bold uppercase tracking-widest text-emerald-800 bg-emerald-100 border border-emerald-300 px-4 py-1.5 rounded-full inline-block shadow-2xs">
+            📰 KABAR & EDUKASI KELUARGA
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#16423C] mt-3 mb-4">
             Berita & Artikel Parenting Islami
           </h2>
-          <p className="text-sm sm:text-base text-[#6A7171] leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed font-sans">
             Wawasan seputar stimulasi tumbuh kembang anak, kiat membersamai hafalan Qur'an di rumah, dan agenda sekolah terkini.
           </p>
         </div>
@@ -37,10 +41,10 @@ export const NewsSection: React.FC = () => {
             <button
               key={tag}
               onClick={() => setSelectedTag(tag)}
-              className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-all font-sans ${
+              className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all font-sans shadow-xs ${
                 selectedTag === tag
-                  ? 'bg-[#16423C] text-white shadow-sm'
-                  : 'bg-[#F9F7F2] text-[#2C3333] hover:bg-[#E7F0ED] hover:text-[#16423C] border border-[#E8E2D6]'
+                  ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-white shadow-amber-500/25'
+                  : 'bg-white text-[#334155] hover:bg-amber-50 hover:text-amber-800 border border-amber-200/80'
               }`}
             >
               {tag}
@@ -54,11 +58,11 @@ export const NewsSection: React.FC = () => {
             <article
               key={article.id}
               onClick={() => setActiveArticle(article)}
-              className="bg-[#F9F7F2] rounded-2xl overflow-hidden border border-[#E8E2D6] hover:border-[#BBD0CA] shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between cursor-pointer group"
+              className="bg-white rounded-3xl overflow-hidden border-2 border-emerald-100/70 hover:border-amber-400 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between cursor-pointer group transform hover:-translate-y-1"
             >
               <div>
                 {/* Image */}
-                <div className="relative aspect-16/10 overflow-hidden bg-slate-200">
+                <div className="relative aspect-16/10 overflow-hidden bg-slate-100">
                   <img
                     src={article.coverImage}
                     alt={article.title}

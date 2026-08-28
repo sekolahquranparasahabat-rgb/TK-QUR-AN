@@ -18,30 +18,71 @@
   }
 
   .bg-theme-canvas {
-    background-color: #F9F7F2;
+    background-color: #FFFDF8;
   }
 
+  /* Cheerful Bright Islamic & Kindergarten Garden Pattern */
   .bg-islamic-pattern {
-    background-color: #F9F7F2;
-    background-image: radial-gradient(#16423C 0.6px, transparent 0.6px), radial-gradient(#C7A351 0.6px, #F9F7F2 0.6px);
+    background-color: #FFFDF8;
+    background-image: radial-gradient(#10B981 0.75px, transparent 0.75px), radial-gradient(#F59E0B 0.75px, #FFFDF8 0.75px);
     background-size: 28px 28px;
     background-position: 0 0, 14px 14px;
-    background-opacity: 0.04;
   }
   
+  .bg-cheerful-garden {
+    background: linear-gradient(180deg, #FFFBEB 0%, #F0FDF4 40%, #E0F2FE 100%);
+  }
+
+  .bg-cheerful-sun {
+    background: linear-gradient(135deg, #FEF9C3 0%, #FFFBEB 50%, #FEF3C7 100%);
+  }
+
+  .bg-cheerful-sky {
+    background: linear-gradient(180deg, #F0F9FF 0%, #E0F2FE 50%, #F0FDF4 100%);
+  }
+
   .bg-pine-pattern {
     background-color: #16423C;
-    background-image: radial-gradient(rgba(199, 163, 81, 0.18) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(245, 158, 11, 0.25) 1px, transparent 1px);
     background-size: 24px 24px;
   }
 
   .gold-accent-text {
-    color: #C7A351;
+    color: #D97706;
   }
 
   .pine-accent-text {
     color: #16423C;
   }
+}
+
+/* Playful floating animation for child-friendly decorative elements */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.05);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
 }
 
 /* Custom smooth scrollbar */
@@ -51,16 +92,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #F9F7F2;
+  background: #FFFDF8;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #16423C;
+  background: #10B981;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #1E5D53;
+  background: #059669;
 }
 
 @media print {
@@ -71,3 +112,4 @@
     display: block !important;
   }
 }
+

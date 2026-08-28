@@ -25,18 +25,22 @@ export const GallerySection: React.FC = () => {
     : galleryItems.filter(item => item.category === selectedCategory);
 
   return (
-    <section id="galeri" className="py-16 sm:py-24 bg-white border-b border-[#E8E2D6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section id="galeri" className="py-16 sm:py-24 bg-gradient-to-b from-[#FFFBEB] via-white to-[#F0F9FF] border-b border-[#BAE6FD] relative overflow-hidden">
+      {/* Cheerful background ambient glows */}
+      <div className="absolute top-1/4 right-0 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-10 left-0 w-80 h-80 bg-sky-200/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-[11px] font-bold uppercase tracking-widest text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-4 py-1.5 rounded-full inline-block">
-            DOKUMENTASI AKTIVITAS
+          <span className="text-[11px] font-bold uppercase tracking-widest text-amber-800 bg-amber-100 border border-amber-300 px-4 py-1.5 rounded-full inline-block shadow-2xs">
+            📸 DOKUMENTASI AKTIVITAS CERIA
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#16423C] mt-3 mb-4">
             Galeri Kegiatan Santri
           </h2>
-          <p className="text-sm sm:text-base text-[#6A7171] leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed font-sans">
             Momen kebersamaan, keceriaan menghafal Al-Qur'an, praktik ibadah, dan eksplorasi dunia anak di TK Qur'an Para Sahabat Kampung Baru.
           </p>
         </div>
@@ -47,10 +51,10 @@ export const GallerySection: React.FC = () => {
             <button
               key={cat}
               onClick={() => setSelectedCategory(cat)}
-              className={`px-4.5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all ${
+              className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all shadow-xs ${
                 selectedCategory === cat
-                  ? 'bg-[#16423C] text-white shadow-sm'
-                  : 'bg-[#F9F7F2] text-[#2C3333] border border-[#E8E2D6] hover:bg-[#E7F0ED]'
+                  ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-white shadow-amber-500/25'
+                  : 'bg-white text-[#334155] border border-amber-200/80 hover:bg-amber-50 hover:text-amber-800'
               }`}
             >
               {cat}
@@ -64,10 +68,10 @@ export const GallerySection: React.FC = () => {
             <div
               key={item.id}
               onClick={() => setActivePhoto(item)}
-              className="group cursor-pointer bg-[#F9F7F2] rounded-2xl overflow-hidden border border-[#E8E2D6] hover:border-[#BBD0CA] shadow-xs hover:shadow-md transition-all duration-300 flex flex-col"
+              className="group cursor-pointer bg-white rounded-3xl overflow-hidden border-2 border-emerald-100/70 hover:border-amber-400 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col transform hover:-translate-y-1"
             >
               {/* Image Thumbnail */}
-              <div className="relative aspect-4/3 overflow-hidden bg-[#16423C]/10">
+              <div className="relative aspect-4/3 overflow-hidden bg-emerald-950/10">
                 <img
                   src={item.imageUrl}
                   alt={item.title}

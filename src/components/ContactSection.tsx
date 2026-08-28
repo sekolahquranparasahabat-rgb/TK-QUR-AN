@@ -29,18 +29,22 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="kontak" className="py-16 sm:py-24 bg-[#F9F7F2] border-b border-[#E8E2D6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section id="kontak" className="py-16 sm:py-24 bg-gradient-to-b from-[#F0FDF4] via-[#FFFDF7] to-[#FFFBEB] border-b border-[#BAE6FD] relative overflow-hidden">
+      {/* Cheerful background ambient glows */}
+      <div className="absolute top-1/4 left-0 w-80 h-80 bg-emerald-200/30 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-10 right-0 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-[11px] font-bold uppercase tracking-widest text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-4 py-1.5 rounded-full inline-block">
-            LAYANAN INFORMASI & LOKASI
+          <span className="text-[11px] font-bold uppercase tracking-widest text-emerald-800 bg-emerald-100 border border-emerald-300 px-4 py-1.5 rounded-full inline-block shadow-2xs">
+            📍 LAYANAN INFORMASI & LOKASI
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#16423C] mt-3 mb-4">
             Hubungi & Kunjungi Kami
           </h2>
-          <p className="text-sm sm:text-base text-[#6A7171] leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed font-sans">
             Silakan berkunjung langsung ke sekolah atau hubungi asatidz kami untuk informasi pendaftaran, kurikulum, dan silaturahim.
           </p>
         </div>
@@ -51,21 +55,21 @@ export const ContactSection: React.FC = () => {
           <div className="lg:col-span-5 space-y-6">
             
             {/* NAP Info Card */}
-            <div className="bg-white rounded-2xl p-6 sm:p-7 border border-[#E8E2D6] space-y-4 shadow-xs">
-              <h3 className="text-base font-serif font-bold text-[#16423C] pb-3 border-b border-[#E8E2D6]">
+            <div className="bg-white rounded-3xl p-6 sm:p-7 border-2 border-emerald-100/80 space-y-4 shadow-md">
+              <h3 className="text-base font-serif font-bold text-[#16423C] pb-3 border-b border-slate-100">
                 Informasi Kantor & Sekolah
               </h3>
 
-              <div className="flex items-start gap-3 text-xs sm:text-sm text-[#2C3333] font-sans">
-                <MapPin className="w-5 h-5 text-[#16423C] shrink-0 mt-0.5" />
+              <div className="flex items-start gap-3 text-xs sm:text-sm text-[#1E293B] font-sans">
+                <MapPin className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-bold text-[#16423C] block">Alamat Resmi:</span>
-                  <span className="text-[#6A7171]">{settings?.address || "Jl. Lintas Jambi - Muara Tembesi, Desa Kampung Baru, Kec. Muara Tembesi, Kab. Batang Hari, Prov. Jambi 36653"}</span>
+                  <span className="text-[#64748B]">{settings?.address || "Jl. Lintas Jambi - Muara Tembesi, Desa Kampung Baru, Kec. Muara Tembesi, Kab. Batang Hari, Prov. Jambi 36653"}</span>
                 </div>
               </div>
 
-              <div className="flex items-start gap-3 text-xs sm:text-sm text-[#2C3333] font-sans">
-                <Clock className="w-5 h-5 text-[#16423C] shrink-0 mt-0.5" />
+              <div className="flex items-start gap-3 text-xs sm:text-sm text-[#1E293B] font-sans">
+                <Clock className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-bold text-[#16423C] block">Jam Operasional:</span>
                   <span className="text-[#6A7171]">{settings?.operationalHours || "Senin - Jum'at: 07.30 - 11.30 WIB"}</span>

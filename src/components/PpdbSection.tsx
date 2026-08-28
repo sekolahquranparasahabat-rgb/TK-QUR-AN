@@ -101,18 +101,22 @@ export const PpdbSection: React.FC = () => {
   };
 
   return (
-    <section id="ppdb" className="py-16 sm:py-24 bg-[#F9F7F2] border-b border-[#E8E2D6]">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6">
+    <section id="ppdb" className="py-16 sm:py-24 bg-gradient-to-b from-[#FFFBEB] via-[#FEF9C3]/30 to-[#F0F9FF] border-b border-[#BAE6FD] relative overflow-hidden">
+      {/* Cheerful background decorative glows */}
+      <div className="absolute top-1/4 left-0 w-80 h-80 bg-amber-200/40 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-10 right-0 w-80 h-80 bg-sky-200/40 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-[11px] font-bold uppercase tracking-widest text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-4 py-1.5 rounded-full inline-block">
-            PENDAFTARAN ONLINE T.A {settings?.academicYear || "2025/2026"}
+          <span className="text-[11px] font-bold uppercase tracking-widest text-amber-800 bg-amber-100 border border-amber-300 px-4 py-1.5 rounded-full inline-block shadow-2xs">
+            📝 PENDAFTARAN ONLINE T.A {settings?.academicYear || "2025/2026"}
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#16423C] mt-3 mb-4">
             Formulir Pendaftaran Santri Baru
           </h2>
-          <p className="text-sm sm:text-base text-[#6A7171] leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed font-sans">
             Daftarkan putra-putri tercinta dengan mudah melalui sistem formulir online resmi TK Qur'an Para Sahabat Kampung Baru.
           </p>
         </div>
@@ -121,32 +125,32 @@ export const PpdbSection: React.FC = () => {
         {step < 4 && (
           <div className="flex items-center justify-between mb-8 max-w-lg mx-auto">
             <div className="flex items-center gap-2">
-              <div className={`w-8 h-8 rounded-full flex items-center justify-center font-bold text-xs ${step >= 1 ? 'bg-[#16423C] text-white' : 'bg-slate-200 text-slate-600'}`}>
+              <div className={`w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs shadow-xs ${step >= 1 ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-white' : 'bg-slate-200 text-slate-600'}`}>
                 1
               </div>
-              <span className="text-xs font-bold text-[#2C3333] hidden sm:inline font-sans">Data Santri</span>
+              <span className="text-xs font-bold text-[#1E293B] hidden sm:inline font-sans">Data Santri</span>
             </div>
-            <div className={`flex-1 h-0.5 mx-3 ${step >= 2 ? 'bg-[#16423C]' : 'bg-[#E8E2D6]'}`}></div>
+            <div className={`flex-1 h-1 mx-3 rounded-full ${step >= 2 ? 'bg-amber-500' : 'bg-slate-200'}`}></div>
 
             <div className="flex items-center gap-2">
-              <div className={`w-8 h-8 rounded-full flex items-center justify-center font-bold text-xs ${step >= 2 ? 'bg-[#16423C] text-white' : 'bg-slate-200 text-slate-600'}`}>
+              <div className={`w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs shadow-xs ${step >= 2 ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-white' : 'bg-slate-200 text-slate-600'}`}>
                 2
               </div>
-              <span className="text-xs font-bold text-[#2C3333] hidden sm:inline font-sans">Data Orang Tua</span>
+              <span className="text-xs font-bold text-[#1E293B] hidden sm:inline font-sans">Data Orang Tua</span>
             </div>
-            <div className={`flex-1 h-0.5 mx-3 ${step >= 3 ? 'bg-[#16423C]' : 'bg-[#E8E2D6]'}`}></div>
+            <div className={`flex-1 h-1 mx-3 rounded-full ${step >= 3 ? 'bg-amber-500' : 'bg-slate-200'}`}></div>
 
             <div className="flex items-center gap-2">
-              <div className={`w-8 h-8 rounded-full flex items-center justify-center font-bold text-xs ${step >= 3 ? 'bg-[#16423C] text-white' : 'bg-slate-200 text-slate-600'}`}>
+              <div className={`w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs shadow-xs ${step >= 3 ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-white' : 'bg-slate-200 text-slate-600'}`}>
                 3
               </div>
-              <span className="text-xs font-bold text-[#2C3333] hidden sm:inline font-sans">Konfirmasi</span>
+              <span className="text-xs font-bold text-[#1E293B] hidden sm:inline font-sans">Konfirmasi</span>
             </div>
           </div>
         )}
 
         {/* Form Container Card */}
-        <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-[#E8E2D6] relative">
+        <div className="bg-white/95 backdrop-blur-xs rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-emerald-100 relative">
           
           {/* STEP 1: DATA CALON SANTRI */}
           {step === 1 && (

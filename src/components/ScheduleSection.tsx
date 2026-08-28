@@ -11,18 +11,22 @@ export const ScheduleSection: React.FC = () => {
   };
 
   return (
-    <section id="jadwal" className="py-16 sm:py-20 bg-[#F9F7F2] border-b border-[#E8E2D6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <section id="jadwal" className="py-16 sm:py-20 bg-gradient-to-b from-[#F0F9FF] via-white to-[#F0FDF4] border-b border-[#BAE6FD] relative overflow-hidden">
+      {/* Playful background glows */}
+      <div className="absolute top-1/3 left-0 w-80 h-80 bg-sky-200/30 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-5 right-0 w-80 h-80 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="text-[11px] font-bold uppercase tracking-widest text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-4 py-1.5 rounded-full inline-block">
-            AGENDA & KALENDER
+          <span className="text-[11px] font-bold uppercase tracking-widest text-sky-800 bg-sky-100 border border-sky-300 px-4 py-1.5 rounded-full inline-block shadow-2xs">
+            📅 AGENDA & KALENDER CERIA
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#16423C] mt-3 mb-4">
             Jadwal Kegiatan Sekolah Real-Time
           </h2>
-          <p className="text-sm sm:text-base text-[#6A7171] leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-[#475569] leading-relaxed font-sans">
             Pantau rangkaian aktivitas akademik, parenting gathering, manasik haji cilik, dan wisuda tahfizh santri secara berkala.
           </p>
         </div>
@@ -32,32 +36,32 @@ export const ScheduleSection: React.FC = () => {
           {schedules.map((item) => (
             <div
               key={item.id}
-              className="bg-white rounded-2xl p-6 border border-[#E8E2D6] hover:border-[#BBD0CA] shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+              className="bg-white rounded-3xl p-6 sm:p-7 border-2 border-sky-100/80 hover:border-amber-400 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between transform hover:-translate-y-1"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#C7A351] bg-[#FDF3E6] border border-[#E8DCC2] px-3 py-1 rounded-full">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-300 px-3 py-1 rounded-full shadow-2xs">
                     {item.category}
                   </span>
                   
                   {item.isUpcoming && (
-                    <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#16423C] bg-[#E7F0ED] px-2.5 py-0.5 rounded-full border border-[#BBD0CA]">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#16423C] animate-pulse"></span>
+                    <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full border border-emerald-300 shadow-2xs">
+                      <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
                       Akan Datang
                     </span>
                   )}
                 </div>
 
-                <h3 className="text-lg font-serif font-bold text-[#16423C] mb-3">
+                <h3 className="text-lg font-serif font-bold text-[#16423C] mb-3 group-hover:text-emerald-800 transition-colors">
                   {item.title}
                 </h3>
 
-                <p className="text-xs sm:text-sm text-[#6A7171] leading-relaxed mb-5 font-sans">
+                <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-5 font-sans">
                   {item.description}
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-[#E8E2D6] space-y-2">
+              <div className="pt-4 border-t border-slate-100 space-y-2">
                 <div className="flex items-center gap-2 text-xs font-semibold text-[#2C3333] font-sans">
                   <Calendar className="w-4 h-4 text-[#16423C] shrink-0" />
                   <span>{item.date}</span>
